@@ -1,0 +1,81 @@
+
+.work {
+    height: 100%;
+    background-color: var(--pastel-red);
+    /* background-image: url("./assets/Bamboo Forest.png"); */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.timer-main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.timer {
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+
+.break-timer {
+    text-align: center;
+    font-size: 5em;
+    /* font-weight: bold; */
+    color: black;
+}
+
+.work-timer {
+    text-align: center;
+    font-size: 1.5em;
+    font-weight: bold;
+    color: transparent;
+    transition: color .2s;
+}
+
+.work-timer.running {
+    color: #424242;
+}
+
+.timer-controls {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    background-color: #cdcdcd;
+    padding: 10px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 2000px;
+    width: min-content;
+}
+
+.main-buttons {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.timer-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    height: 48px;
+    width: 48px;
+}
+
+.timer-button svg {
+    height: 60%;
+    width: 60%;
+
+}
+
